@@ -1,0 +1,21 @@
+{
+  "name": "novastar-vx-series-qsys-plugin",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Q-SYS 10.2+ plugin for NovaStar VX400, VX600 and VX1000 non-Pro processors",
+  "scripts": {
+    "build": "node tools/build.js",
+    "build:qplugx": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-qplugx.ps1",
+    "test": "node tests/run.js",
+    "test:hardware:readonly": "node tools/hardware-readonly.js",
+    "verify": "node tools/verify.js",
+    "check": "npm test && npm run build && npm run verify",
+    "install:qsys": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/install.ps1"
+  },
+  "devDependencies": {
+    "fengari": "^0.1.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

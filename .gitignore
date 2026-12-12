@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+output/
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.autosave
+*.qsys~
+.DS_Store
+Thumbs.db
+*.qplugx
+package/
+dist/

@@ -1,0 +1,7 @@
+-- Generated artifact entry point. Keep modules ordered: shared data, design-time,
+-- protocol, then runtime.
+--[[ #include "info.lua" ]]
+--[[ #include "profiles.lua" ]]
+--[[ #include "design.lua" ]]
+--[[ #include "protocol.lua" ]]
+--[[ #include "runtime.lua" ]]
