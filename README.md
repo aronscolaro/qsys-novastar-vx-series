@@ -261,3 +261,7 @@ The build adds begin/end comments around each include to simplify diagnostics in
 - [Independent implementation in Bitfocus Companion](https://github.com/bitfocus/companion-module-novastar-controller)
 
 NovaStar protocol PDFs are not redistributed in this repository. Consult NovaStar for the current protocol documentation.
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0 only](LICENSE). See [NOTICE](NOTICE) for development attribution. When redistributing a version, preserve the notices and provide its corresponding source under GPLv3.
