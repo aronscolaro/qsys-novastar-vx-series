@@ -1,6 +1,15 @@
 # NovaStar VX Series for Q-SYS
 
-Q-SYS 10.2+ plugin for controlling **NovaStar VX400, VX600, and VX1000 non-Pro** video processors over TCP. A single instance controls one device and automatically selects the correct profile after querying its `ModeID`. Version 1.1.1 provides an English-only interface and documentation, project credits, and an encrypted `.qplugx` distribution package while preserving the configurable shortcuts and built-in help introduced in version 1.1.0.
+<!-- current-main-package -->
+**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.1.2
+
+[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-novastar-vx-series/raw/refs/heads/main/downloads/qsys-novastar-vx-series.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+
+Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+
+All seven pages show the development credit and license. The existing processor profiles and protocol are unchanged.
+
+Q-SYS 10.2+ plugin for controlling **NovaStar VX400, VX600, and VX1000 non-Pro** video processors over TCP. A single instance controls one device and automatically selects the correct profile after querying its `ModeID`. Version 1.1.2 provides an English-only interface and documentation, project credits, and an encrypted `.qplugx` distribution package while preserving the configurable shortcuts and built-in help introduced in version 1.1.0.
 
 > This project is not compatible with the VX Pro product line. Do not point the plugin at TCP port 15200 on a VX Pro device.
 
@@ -106,7 +115,7 @@ The installer compares SHA-256 hashes before and after copying. It installs only
 
 ## Using the plugin in Q-SYS Designer
 
-1. Download the `.qplugx` from [Releases](https://github.com/aronscolaro/qsys-novastar-vx-series/releases/download/v1.1.1/NovaStar_VX_Series.qplugx), copy it to the Q-SYS Designer plugins folder, and restart Designer.
+1. Extract the .qplugx from the Plugins folder in the package above, copy it to the Q-SYS Designer plugins folder, and restart Designer.
 2. Find **NovaStar VX Series** in the plugin inventory and add it to the design.
 3. On the **Setup** page, enter the processor's IP address. The port is fixed at 5200.
 4. Enable **Connect** and wait for `Connected = true`, the model in **DetectedModel**, and the expected `ModeID`.
@@ -223,6 +232,7 @@ This sequence is a future test procedure and has not yet been performed for the 
 
 ## Version history
 
+- **1.1.2** adds development and license credits to all seven pages.
 - **1.1.1:** converts all plugin UI and documentation text to English; adds developer, contact, and support credits; adds verified encrypted `.qplugx` packaging.
 - **1.1.0:** adds Shortcuts, Help, Save Preset with double confirmation, and Layer On/Off/Toggle gated by the capability probe; preserves the existing controls and GUID.
 - **1.0.0:** first operational release with handshake, brightness, modes, test pattern, preset recall, input selection, polling, and diagnostics. Preset save/delete and layer state control were deliberately outside this release.

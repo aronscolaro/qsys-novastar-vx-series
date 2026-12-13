@@ -4,7 +4,7 @@ dofile("src/profiles.lua")
 dofile("src/design.lua")
 
 T.eq(PluginInfo.Id, "eaeb202d-477f-42f6-b0d5-afd856adca1a", "plugin GUID is stable")
-T.eq(PluginInfo.Version, "1.1.1")
+T.eq(PluginInfo.Version, "1.1.2")
 T.contains(PluginInfo.Model, "VX400")
 T.contains(GetPrettyName({}), "NovaStar VX Series")
 

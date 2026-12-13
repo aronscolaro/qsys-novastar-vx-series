@@ -1,9 +1,11 @@
+-- Developed by Aron Scolaro
+-- SPDX-License-Identifier: GPL-3.0-only
 -- NovaStar VX Series controller for Q-SYS Designer/Core 10.2+
 
 PluginInfo = {
   Name = "Video~NovaStar~VX Series",
-  Version = "1.1.1",
-  BuildVersion = "1.1.1.0",
+  Version = "1.1.2",
+  BuildVersion = "1.1.2.0",
   Id = "eaeb202d-477f-42f6-b0d5-afd856adca1a",
   Author = "Aron Scolaro and Jota Soares",
   Support = "Nova_XD Technology Experience and AVXP Experience",

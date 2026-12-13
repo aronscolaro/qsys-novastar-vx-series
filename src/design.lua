@@ -233,6 +233,8 @@ function GetControlLayout(props)
   Canvas(graphics)
   Header(graphics, page)
   HeaderStatus(layout)
+  Label(graphics, "Developed by Aron Scolaro  ·  GPLv3", 352, 10, 278, 20, "Right", C.Muted)
+  Label(graphics, "Co-developer: Jota Soares", 442, 32, 188, 20, "Right", C.Muted)
 
   if page == "Setup" then
     Group(graphics, "Connection", 16, 68, 868, 130)
