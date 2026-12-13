@@ -396,11 +396,14 @@ function writeFragmented(socket, data, size, gap, done) {
 
   let offset = 0
   const writeNext = () => {
-    if (offset >= data.length) {
-      if (done) done()
+    if (socket.destroyed) return
+    const end = Math.min(offset + size, data.length)
+    if (end === data.length) {
+      // Delay only between fragments. A client can submit its next request
+      // as soon as it receives the last bytes of this frame.
+      socket.write(data.subarray(offset, end), done)
       return
     }
-    const end = Math.min(offset + size, data.length)
     socket.write(data.subarray(offset, end))
     offset = end
     setTimeout(writeNext, gap)

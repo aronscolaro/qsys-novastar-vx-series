@@ -90,7 +90,7 @@ module.exports = async function runSimulatorE2E() {
     profile: 'vx1000',
     delay: 0,
     fragment: 7,
-    fragmentGap: 1,
+    fragmentGap: 6,
     corruptEvery: 0,
     closeAfter: 0,
     coalesceMs: 0,
@@ -117,9 +117,8 @@ module.exports = async function runSimulatorE2E() {
     assert.equal(model.subarray(18, 20).toString('hex'), '0c62')
     assert.equal(frameChecksumIsValid(model), true)
 
-    // Receiving the final fragment can precede the server-side write callback
-    // by one event-loop turn. Wait for that callback before the next request.
-    await waitForCondition(() => instance.state.responses === 1, 'first response completion')
+    // A real client only sees complete frames. Issue the next request
+    // immediately, without polling the simulator's internal state.
     socket.write(makeInputQuery(0x32))
     const inputs = await readFrame()
     assert.equal(inputs[3], 0x32)
