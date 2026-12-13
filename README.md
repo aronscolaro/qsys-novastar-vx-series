@@ -1,17 +1,38 @@
 # NovaStar VX Series for Q-SYS
 
-<!-- current-main-package -->
-**Developed by Aron Scolaro** · [GPLv3](LICENSE) · Version 1.1.2
+![Version 1.1.2](docs/badges/version.svg) ![Q-SYS Designer 10.5.1 F6](docs/badges/designer.svg) [![License GPLv3](docs/badges/license.svg)](LICENSE)
 
-[Download the current Q-SYS package](https://github.com/aronscolaro/qsys-novastar-vx-series/raw/refs/heads/main/downloads/qsys-novastar-vx-series.zip) · [SHA-256](downloads/SHA256SUMS.txt)
+Control one NovaStar **VX400, VX600 or VX1000** per instance. The plugin reads the model over TCP and selects its profile automatically. VX Pro models use a different protocol.
 
-Install the files in `Plugins/`. The archive includes the corresponding editable code in `Source/`. Install only one format for each plugin ID.
+[![Download Q-SYS ZIP](docs/badges/download.svg)](https://github.com/aronscolaro/qsys-novastar-vx-series/raw/refs/heads/main/downloads/qsys-novastar-vx-series.zip)　[SHA-256](downloads/SHA256SUMS.txt)　·　**Developed by Aron Scolaro**　·　[aronscolaro.com](https://aronscolaro.com)
 
-All seven pages show the development credit and license. The existing processor profiles and protocol are unchanged.
+![VX1000 identified as 0C62 by the local TCP simulator](docs/images/novastar-vx-02-online.png)
 
-Q-SYS 10.2+ plugin for controlling **NovaStar VX400, VX600, and VX1000 non-Pro** video processors over TCP. A single instance controls one device and automatically selects the correct profile after querying its `ModeID`. Version 1.1.2 provides an English-only interface and documentation, project credits, and an encrypted `.qplugx` distribution package while preserving the configurable shortcuts and built-in help introduced in version 1.1.0.
+The local TCP simulator at 127.0.0.1 reports a VX1000. The green online indicator shows a simulated connection.
+
+Enter the processor address and press **Connect**. Check the detected model before operating layers or presets. Local VX600 and VX1000 sessions each completed 17 requests and 17 responses.
+
+Extract the ZIP and install **Plugins/NovaStar_VX_Series.qplugx**. Keep one installed copy per plugin ID.
 
 > This project is not compatible with the VX Pro product line. Do not point the plugin at TCP port 15200 on a VX Pro device.
+
+## Panels and properties
+
+Captured in Q-SYS Designer 10.5.1 on Windows in local emulation (F6).
+
+<details>
+<summary>Setup before connecting</summary>
+
+![VX Setup before detection with model unknown and writes locked](docs/images/novastar-vx-01-setup.png)
+
+</details>
+
+<details>
+<summary>Diagnostic properties</summary>
+
+![VX debug output properties](docs/images/novastar-vx-properties.png)
+
+</details>
 
 ## Validation status
 
